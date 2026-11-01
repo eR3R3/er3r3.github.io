@@ -124,7 +124,7 @@ ninja.data = [{
               window.location.href = "/projects/5_project/";
             },},{id: "projects-panopticon",
           title: 'Panopticon',
-          description: "Watching or Being Watched? (监视，还是被监视?) — interactive VR installation on surveillance, built around Foucault&#39;s reading of Bentham&#39;s Panopticon. CS × Visual Arts joint exhibition at Pinghe.",
+          description: "Watching or Being Watched? — interactive VR installation on surveillance, built around Foucault&#39;s reading of Bentham&#39;s Panopticon. CS × Visual Arts joint exhibition at Pinghe.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
             },},{id: "projects-sashimiyo",
