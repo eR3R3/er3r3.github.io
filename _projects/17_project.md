@@ -62,10 +62,6 @@ State machines are the right abstraction for this because:
 - Transitions are **explicit**. Illegal moves (e.g. extending the arm while stowed) are physically impossible rather than relying on code discipline.
 - Debugging under competition pressure is **tractable**. You can see which state the subsystem thinks it's in and reason about why.
 
-### Cross-project connections
-
-Robotics made spatial understanding feel like a *concrete* problem rather than an academic one. The robot needs on-field 3D localization, and that overlapped directly with the computer-vision research (CaRF, GeoCGA) I was doing. Working across the robot code and the scouting software made me think about how each technical decision would eventually affect what the drive team could do on the field.
-
 ### Also
 
 For the matching web platform that captures and surfaces this match data, see **[IronPulse Scouting](/projects/4_project/)**.

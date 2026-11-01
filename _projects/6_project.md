@@ -1,13 +1,13 @@
 ---
 layout: page
 title: Panopticon
-description: "<em>Watching or Being Watched? (监视，还是被监视?)</em> — interactive VR installation on surveillance, built around Foucault's reading of Bentham's Panopticon. CS × Visual Arts joint exhibition at Pinghe."
+description: "<em>Watching or Being Watched?</em> — interactive VR installation on surveillance, built around Foucault's reading of Bentham's Panopticon. CS × Visual Arts joint exhibition at Pinghe."
 img: assets/img/projects/panopticon_exhibition_poster.jpg
 importance: 1
 category: art
 ---
 
-- **Full title:** *Watching or Being Watched? (监视，还是被监视?)*
+- **Full title:** *Watching or Being Watched?*
 - **Collaborators:** 徐一诺 Eva, 何其乐 Simona, 陶誉文 Lucas
 - **Platform:** Unity + OpenXR + C#; 3D modeling in Blender / Substance
 - **Hardware:** VR headset + external projectors

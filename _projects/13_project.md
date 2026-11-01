@@ -37,22 +37,6 @@ Elkwood is a first-person VR horror game set in a forest. A creature stalks the 
         {% include figure.liquid path="assets/img/projects/elkwood_4.png" title="Elkwood encounter" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/projects/elkwood_5.png" title="Elkwood environment" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/projects/elkwood_6.png" title="Elkwood lighting" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/projects/elkwood_7.png" title="Elkwood model" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/projects/elkwood_8.png" title="Elkwood final" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
 <div class="caption">Screens from the VR horror build. Made at CMU National High School Game Academy, summer 2026.</div>
 
 ### My contributions

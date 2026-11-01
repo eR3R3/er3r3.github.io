@@ -62,9 +62,14 @@ _styles: >
     margin: 0;
     font-weight: 500;
   }
+  .ft-sublinks {
+    display: flex;
+    gap: 1.3rem;
+    margin-top: 0.9rem;
+    flex-wrap: wrap;
+  }
   .ft-sublink {
     display: inline-block;
-    margin-top: 0.9rem;
     font-size: 0.85rem;
     color: var(--global-theme-color);
     text-decoration: none;
@@ -114,7 +119,10 @@ _styles: >
       <h2 class="ft-title">GeoCGA</h2>
       <p class="ft-sub">Sole First Author</p>
     </a>
-    <a class="ft-sublink" href="https://cvpr.thecvf.com/virtual/2026/poster/38204" target="_blank" rel="noopener">CVPR virtual site</a>
+    <div class="ft-sublinks">
+      <a class="ft-sublink" href="https://cvpr.thecvf.com/virtual/2026/poster/38204" target="_blank" rel="noopener">CVPR virtual site</a>
+      <a class="ft-sublink" href="https://github.com/eR3R3/GeoCGA" target="_blank" rel="noopener">Code</a>
+    </div>
   </div>
   <div class="featured-tile">
     <a class="ft-main" href="{{ '/projects/1_project/' | relative_url }}">
@@ -122,7 +130,10 @@ _styles: >
       <h2 class="ft-title">CaRF</h2>
       <p class="ft-sub">Team Shanghai</p>
     </a>
-    <a class="ft-sublink" href="https://isef.net/project/teca020-carf-camera-aware-referring-field" target="_blank" rel="noopener">ISEF project page</a>
+    <div class="ft-sublinks">
+      <a class="ft-sublink" href="https://isef.net/project/teca020-carf-camera-aware-referring-field" target="_blank" rel="noopener">ISEF project page</a>
+      <a class="ft-sublink" href="https://github.com/eR3R3/CaRF" target="_blank" rel="noopener">Code</a>
+    </div>
   </div>
 </div>
 
