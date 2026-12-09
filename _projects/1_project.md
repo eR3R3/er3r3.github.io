@@ -14,14 +14,15 @@ after_references_caption: ICME 2026 Oral (Bangkok) presentation. Closing slide.
 
 - **Full title:** *CaRF: Camera-Aware Cross-View Alignment for Referring 3D Gaussian Splatting Segmentation*
 - **Highlights:**
-  - IEEE ICME 2026, oral presentation (top 5%)
+  - IEEE ICME 2026, Oral presentation (top 5%)
   - Shanghai representative on **Team China** at the ***2026 Regeneron ISEF***, project **TECA020** (Technology Enhances the Arts)
+  - **Bronze Award (Computer Science)**, ***2026 S.-T. Yau High School Science Award*** global final, Tsinghua University
   - **Outstanding Student Award**, Science Talent Program (Yingcai), Shanghai cohort
 - **Role:** Sole first author
 - **Mentors:** Xin Tan and Yuan Xie (ECNU)
 - **Second-draft reviewer:** Kanglei Zhou (Tsinghua)
 - **Program:** **Science Talent Program (Yingcai), Shanghai**. 2025 cohort (admission rate 62/1033), jointly organized by the **Ministry of Education of China** and the **China Association for Science and Technology (CAST)**.
-- **Links:** [arXiv:2511.03992](https://arxiv.org/abs/2511.03992) · [GitHub (eR3R3/CaRF)](https://github.com/eR3R3/CaRF) · [ISEF project page](https://isef.net/project/teca020-carf-camera-aware-referring-field) · [ISEF presentation (YouTube)](https://www.youtube.com/watch?v=kEip8v9I2Q8)
+- **Links:** [arXiv:2511.03992](https://arxiv.org/abs/2511.03992) · [Paper PDF]({{ 'assets/pdf/CaRF_arxiv_2511.03992.pdf' | relative_url }}) · [GitHub (eR3R3/CaRF)](https://github.com/eR3R3/CaRF) · [ISEF project page](https://isef.net/project/teca020-carf-camera-aware-referring-field) · [ISEF presentation (YouTube)](https://www.youtube.com/watch?v=kEip8v9I2Q8)
 
 ### ISEF quad chart
 
@@ -36,6 +37,15 @@ The complete 4608×4608 poster covering motivation, methodology, ablations, iter
 <div style="aspect-ratio: 16/9; width: 100%; margin: 1.5rem 0;">
   <iframe src="https://www.youtube.com/embed/kEip8v9I2Q8" title="2026 ISEF Finalist Project CaRF" style="width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 </div>
+
+### Paper
+
+<iframe src="{{ '/assets/pdf/CaRF_arxiv_2511.03992.pdf' | relative_url }}"
+        width="100%" height="1100px"
+        style="border: 1px solid #333; border-radius: 4px; margin: 1.5rem 0;">
+</iframe>
+
+[Download PDF]({{ '/assets/pdf/CaRF_arxiv_2511.03992.pdf' | relative_url }})
 
 ### The task (R3DGS)
 
@@ -138,5 +148,24 @@ Slides from the talk I gave at the ICME 2026 Oral session in Bangkok. Click any 
   </div>
   <div class="col-md-6 mt-3 mt-md-0">
     {% include figure.liquid path="assets/img/projects/carf_isef_team_photo.jpg" title="Team China group photo at the Regeneron ISEF 2026 backdrop." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+
+<div style="margin-top: 2rem;"></div>
+
+#### ICME 2026 Oral, Bangkok
+
+{% include figure.liquid path="assets/img/projects/carf_icme_badge_bangkok.jpg" title="ICME 2026 conference badge, Bangkok (5–9 July 2026)." class="img-fluid rounded z-depth-1" zoomable=true %}
+
+<div style="margin-top: 2rem;"></div>
+
+#### S.-T. Yau High School Science Award 2026, Tsinghua University
+
+<div class="row mt-3">
+  <div class="col-md-6 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/carf_yau_bronze_stage.jpg" title="On stage at the 2026 S.-T. Yau High School Science Award Bronze Awards (Computer Science) ceremony." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+  <div class="col-md-6 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/carf_yau_tsinghua_backdrop.jpg" title="2026 S.-T. Yau High School Science Award final at Tsinghua University (2026.12.5–6)." class="img-fluid rounded z-depth-1" zoomable=true %}
   </div>
 </div>
