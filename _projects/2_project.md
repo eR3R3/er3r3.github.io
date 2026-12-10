@@ -7,9 +7,9 @@ importance: 2
 category: computer-science
 ---
 
-- **Full title:** *Geometry-Aware Cross-Modal Graph Alignment for Referring Segmentation in 3D Gaussian Splatting*
+- **Full title:** _Geometry-Aware Cross-Modal Graph Alignment for Referring Segmentation in 3D Gaussian Splatting_
 - **Highlights:**
-  - ***CVPR 2026***, Poster session (Saturday June 6, 2026, 11:45 AM – 1:45 PM MDT, Vancouver)
+  - **_CVPR 2026_**, Poster session (Saturday June 6, 2026, 11:45 AM – 1:45 PM MDT, Vancouver)
 - **Role:** Sole first author
 - **Co-authors:** Kanglei Zhou (Tsinghua), Chang Li, Liyuan Wang
 - **Links:** [CVPR virtual site (poster 38204)](https://cvpr.thecvf.com/virtual/2026/poster/38204) · [Paper PDF]({{ 'assets/pdf/GeoCGA_CVPR2026.pdf' | relative_url }}) · [Paper walkthrough (YouTube)](https://www.youtube.com/watch?v=jtZWzR-rODs) · [Poster PDF]({{ 'assets/pdf/CVPR_26___8490___GeoCGA.pdf' | relative_url }}) · [GitHub (eR3R3/GeoCGA)](https://github.com/eR3R3/GeoCGA)
@@ -36,7 +36,7 @@ The full 4800×2411 CVPR 2026 poster-paper covering motivation, method, and resu
 ### The task (R3DGS)
 
 - **Referring 3D Gaussian Splatting Segmentation** requires generating a 2D mask for a specific object given a natural-language description.
-- Queries typically rely on **spatial relationships** rather than appearance (e.g. *"the bottle between the apple and the banana"*).
+- Queries typically rely on **spatial relationships** rather than appearance (e.g. _"the bottle between the apple and the banana"_).
 - The core challenge: resolving references when multiple objects share appearance but differ in position.
 
 ### Limitations of the prior SOTA

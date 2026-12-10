@@ -12,13 +12,13 @@ category: math
 
 ### The question
 
-Mega sports events — Super Bowl, Olympics, World Cup — generate concentrated environmental impact in a very short window: travel, lodging, stadium energy, water, waste. But host-city selection almost never treats environmental performance as the *primary* criterion. What would change if it did?
+Mega sports events — Super Bowl, Olympics, World Cup — generate concentrated environmental impact in a very short window: travel, lodging, stadium energy, water, waste. But host-city selection almost never treats environmental performance as the _primary_ criterion. What would change if it did?
 
 ### Our three-layer model
 
 - **Model 1 — Life-cycle event footprint.** Using Super Bowl LIX in New Orleans as a baseline, we decomposed emissions into long-distance travel, local transport, stadium energy, hotels, food, water, and waste. Published emission factors were combined with event-specific data to compute total and per-spectator GHG emissions.
 - **Model 2 — City-level sustainability score \\(S_c\\).** We normalized five indicators per candidate city — per-spectator GHG emissions, electricity carbon intensity, regional water stress, waste-diversion performance, and a travel metric combining transit access and distance from the U.S. fan base — then combined them into a weighted linear index (lower = more sustainable).
-- **Model 3 — Tournament format optimization.** We extended the framework beyond a single-site event to a *distributed-tournament* design that could lower the carbon footprint of a World Cup.
+- **Model 3 — Tournament format optimization.** We extended the framework beyond a single-site event to a _distributed-tournament_ design that could lower the carbon footprint of a World Cup.
 
 ### Outcomes
 

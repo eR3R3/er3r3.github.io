@@ -7,7 +7,7 @@ importance: 1
 category: art
 ---
 
-- **Full title:** *Watching or Being Watched?*
+- **Full title:** _Watching or Being Watched?_
 - **Collaborators:** 徐一诺 Eva, 何其乐 Simona, 陶誉文 Lucas
 - **Platform:** Unity + OpenXR + C#; 3D modeling in Blender / Substance
 - **Hardware:** VR headset + external projectors
@@ -26,7 +26,7 @@ category: art
 
 ### The concept
 
-Foucault reads Bentham's Panopticon not just as a prison design but as a model of surveillance and social control: the subject *internalizes* the possibility of being watched. One participant becomes the primary subject by wearing the VR headset, while surrounding viewers observe that participant as part of a larger system of surveillance — enacting the endless cycle of monitoring that the piece is about.
+Foucault reads Bentham's Panopticon not just as a prison design but as a model of surveillance and social control: the subject _internalizes_ the possibility of being watched. One participant becomes the primary subject by wearing the VR headset, while surrounding viewers observe that participant as part of a larger system of surveillance — enacting the endless cycle of monitoring that the piece is about.
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
@@ -51,7 +51,7 @@ An interactive VR installation where the viewer's own perspective reshapes the s
 
 ### My side of the collaboration
 
-I designed and developed the technical system — **Unity, OpenXR, C#**, 3D modeling in **Blender** and texturing in **Substance** (VR environment + eye models), VR hardware integration, and projection — around the structures and visual language Eva and Simona had developed. Working this way reminded me that technical choices are an aesthetic choice: what the system *can't* render shapes what the piece *means*.
+I designed and developed the technical system — **Unity, OpenXR, C#**, 3D modeling in **Blender** and texturing in **Substance** (VR environment + eye models), VR hardware integration, and projection — around the structures and visual language Eva and Simona had developed. Working this way reminded me that technical choices are an aesthetic choice: what the system _can't_ render shapes what the piece _means_.
 
 ### Significance
 

@@ -55,9 +55,10 @@ Behind-the-scenes footage and photos from the shop — assembly, iteration, test
 
 ### My contributions
 
-State-machine code for the robot's subsystems — intake, arm, elevator, scoring mechanism. In a competition robot, each subsystem has to transition between well-defined states quickly and predictably — *intake running*, *intake stowed*, *arm scoring*, *arm resetting* — because the drive team is making decisions on a 15-second time budget.
+State-machine code for the robot's subsystems — intake, arm, elevator, scoring mechanism. In a competition robot, each subsystem has to transition between well-defined states quickly and predictably — _intake running_, _intake stowed_, _arm scoring_, _arm resetting_ — because the drive team is making decisions on a 15-second time budget.
 
 State machines are the right abstraction for this because:
+
 - The behavior is **legible** to both software and the drivers. The drive team can learn the robot by learning the state names.
 - Transitions are **explicit**. Illegal moves (e.g. extending the arm while stowed) are physically impossible rather than relying on code discipline.
 - Debugging under competition pressure is **tractable**. You can see which state the subsystem thinks it's in and reason about why.

@@ -41,9 +41,9 @@ Elkwood is a first-person VR horror game set in a forest. A creature stalks the 
 
 ### My contributions
 
-- VR interaction and camera handling in Unity: tuning head-tracking responsiveness so the creature could feel *behind* you without inducing nausea.
+- VR interaction and camera handling in Unity: tuning head-tracking responsiveness so the creature could feel _behind_ you without inducing nausea.
 - Audio-driven tension: the creature announces itself through directional footsteps and breathing before it enters your sight.
-- Scene design and lighting choices to control what the player sees at any given moment. Most of the fear-work is what you *can't* see.
+- Scene design and lighting choices to control what the player sees at any given moment. Most of the fear-work is what you _can't_ see.
 
 <div style="margin-top: 3rem;"></div>
 

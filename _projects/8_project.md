@@ -95,4 +95,4 @@ An online platform for math and programming lessons aimed at international middl
 
 ### Takeaways from teaching
 
-Explaining a proof out loud is the fastest way to find out whether I actually understand it. When I think I know a step but can't explain why that step comes *next*, the gap is real. Making these videos has been one of the clearest tools I have for checking my own thinking.
+Explaining a proof out loud is the fastest way to find out whether I actually understand it. When I think I know a step but can't explain why that step comes _next_, the gap is real. Making these videos has been one of the clearest tools I have for checking my own thinking.

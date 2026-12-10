@@ -12,11 +12,11 @@ after_references_caption: ICME 2026 Oral (Bangkok) presentation. Closing slide.
 
 {% include figure.liquid path="assets/img/projects/carf_title_banner.png" title="CaRF: Camera Aware Referring Field (ISEF 2026, TECA020)" class="img-fluid rounded z-depth-1" zoomable=true %}
 
-- **Full title:** *CaRF: Camera-Aware Cross-View Alignment for Referring 3D Gaussian Splatting Segmentation*
+- **Full title:** _CaRF: Camera-Aware Cross-View Alignment for Referring 3D Gaussian Splatting Segmentation_
 - **Highlights:**
   - IEEE ICME 2026, Oral presentation (top 5%)
-  - Shanghai representative on **Team China** at the ***2026 Regeneron ISEF***, project **TECA020** (Technology Enhances the Arts)
-  - **Bronze Award (Computer Science)**, ***2026 S.-T. Yau High School Science Award*** global final, Tsinghua University
+  - Shanghai representative on **Team China** at the **_2026 Regeneron ISEF_**, project **TECA020** (Technology Enhances the Arts)
+  - **Bronze Award (Computer Science)**, **_2026 S.-T. Yau High School Science Award_** global final, Tsinghua University
   - **Outstanding Student Award**, Science Talent Program (Yingcai), Shanghai cohort
 - **Role:** Sole first author
 - **Mentors:** Xin Tan and Yuan Xie (ECNU)
@@ -49,13 +49,13 @@ The complete 4608×4608 poster covering motivation, methodology, ablations, iter
 
 ### The task (R3DGS)
 
-- **Referring 3D Gaussian Splatting Segmentation** was introduced in the ICML 2025 oral paper *ReferSplat*.
+- **Referring 3D Gaussian Splatting Segmentation** was introduced in the ICML 2025 oral paper _ReferSplat_.
 - Unlike earlier 3D segmentation work that just **selects** an object, R3DGS asks the model to **generate an actual 2D mask**.
-- The text query includes adjectives and spatial relationships (e.g. *"the small bottle to the left of the apple."*).
+- The text query includes adjectives and spatial relationships (e.g. _"the small bottle to the left of the apple."_).
 
 ### Limitations of the prior SOTA
 
-- *ReferSplat*'s cross-modal alignment captures spatial semantics effectively.
+- _ReferSplat_'s cross-modal alignment captures spatial semantics effectively.
 - Reproduction reveals **substantial mask-quality degradation under novel views**.
 - A given object may be partially segmented or contaminated by neighbors under pose variation.
 
