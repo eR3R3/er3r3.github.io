@@ -42,6 +42,8 @@ Outside research, I lead **[PHCS](/projects/)**, our school's Computer Science C
 I am also:
 
 - A **Research Intern** at Tsinghua with Dr. Kanglei Zhou
+- The **Lead Programmer** at **[FRC 6941 IronPulse](/projects/17_project/)** (REEFSCAPE 2025, Houston Championship Finalist)
+- A **System Developer** at the **[AdventureX 2025 hackathon](/projects/5_project/)** (Silver Prize)
 - **USACO Platinum**, **Kaggle Competition Master**, AMC/AIME, BMT Gold
 
 I like **distributed systems, databases, parallel programming, and GPU kernels** as much as I like 3D vision. I'm still figuring out which I want to do most. On the side I draw, play basketball, and reread Chinese fantasy novels (玄幻小说), especially _择天记_.
