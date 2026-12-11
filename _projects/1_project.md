@@ -15,13 +15,13 @@ after_references_caption: ICME 2026 Oral (Bangkok) presentation. Closing slide.
 - **Full title:** _CaRF: Camera-Aware Cross-View Alignment for Referring 3D Gaussian Splatting Segmentation_
 - **Highlights:**
   - IEEE ICME 2026, Oral presentation (top 5%)
-  - Shanghai representative on **Team China** at the **_2026 Regeneron ISEF_**, project **TECA020** (Technology Enhances the Arts)
-  - **Bronze Award (Computer Science)**, **_2026 S.-T. Yau High School Science Award_** global final, Tsinghua University
-  - **Outstanding Student Award**, Science Talent Program (Yingcai), Shanghai cohort
+  - Shanghai representative on Team China at the _2026 Regeneron ISEF_, project TECA020 (Technology Enhances the Arts)
+  - Bronze Award (Computer Science), _2026 S.-T. Yau High School Science Award_ global final, Tsinghua University
+  - Outstanding Student Award, Science Talent Program (Yingcai), Shanghai cohort
 - **Role:** Sole first author
 - **Mentors:** Xin Tan and Yuan Xie (ECNU)
 - **Second-draft reviewer:** Kanglei Zhou (Tsinghua)
-- **Program:** **Science Talent Program (Yingcai), Shanghai**. 2025 cohort (admission rate 62/1033), jointly organized by the **Ministry of Education of China** and the **China Association for Science and Technology (CAST)**.
+- **Program:** Science Talent Program (Yingcai), Shanghai. 2025 cohort (admission rate 62/1033), jointly organized by the Ministry of Education of China and the China Association for Science and Technology (CAST).
 - **Links:** [arXiv:2511.03992](https://arxiv.org/abs/2511.03992) · [Paper PDF]({{ 'assets/pdf/CaRF_arxiv_2511.03992.pdf' | relative_url }}) · [GitHub (eR3R3/CaRF)](https://github.com/eR3R3/CaRF) · [ISEF project page](https://isef.net/project/teca020-carf-camera-aware-referring-field) · [ISEF presentation (YouTube)](https://www.youtube.com/watch?v=kEip8v9I2Q8)
 
 ### ISEF quad chart

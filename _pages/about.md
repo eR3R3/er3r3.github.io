@@ -37,7 +37,7 @@ My current focus is **physical AI** and **3D scene understanding** — teaching 
   - An **Outstanding Student** at the National Talent Program (英才计划) with Prof. Xin Tan at ECNU
 - **[GeoCGA](/projects/2_project/)** — [CVPR 2026](https://cvpr.thecvf.com/Conferences/2026), poster
 
-Outside research, I lead **[PHCS](/projects/)**, our school's Computer Science Club, and built **[Casphere](/projects/3_project/)** — the school's official CAS platform (700+ users, 100+ clubs). I also program for **[FRC 6941 IronPulse Robotics](/projects/17_project/)** (REEFSCAPE 2025, Houston Championship Finalist) and spent the summer of 2026 at **[Carnegie Mellon's National High School Game Academy](/projects/13_project/)** as a programmer and later producer.
+Outside research, I lead **[PHCS](/projects/)**, our school's Computer Science Club, and built **[Casphere](/projects/3_project/)** — the school's official CAS platform (700+ users, 100+ clubs). I also program for **[FRC 6941 IronPulse Robotics](/projects/17_project/)** (REEFSCAPE 2025, Houston Championship Finalist) and spent the summer of 2026 at **[Carnegie Mellon's National High School Game Academy](/projects/13_project/)** as a programmer.
 
 I am also:
 
