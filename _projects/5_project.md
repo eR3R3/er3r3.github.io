@@ -16,6 +16,35 @@ category: computer-science
 
 {% include figure.liquid path="assets/img/projects/silentspeak_product.png" title="Silent Speak — product definition: Lip Link Cam + Even G1 AR glasses." class="img-fluid rounded z-depth-1" zoomable=true %}
 
+<div class="row mt-3">
+  <div class="col-md-6 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/silentspeak_hardware_open.jpg" title="Even G1 glasses in case with the Lip Link Cam module." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+  <div class="col-md-6 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/silentspeak_hardware_angle.jpg" title="Lip Link Cam board and Even G1 — on the hackathon bench." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+
+### On-site at AdventureX 2025
+
+<div class="row mt-3">
+  <div class="col-md-12 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/silentspeak_venue.jpg" title="AdventureX 2025 hackathon hall (Hangzhou)." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+
+<div class="row mt-3">
+  <div class="col-md-4 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/silentspeak_team_debug.jpg" title="Debugging the vision pipeline with the team." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+  <div class="col-md-4 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/silentspeak_team_review.jpg" title="Reviewing the integration between Lip Link Cam and Even G1." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+  <div class="col-md-4 mt-3 mt-md-0">
+    {% include figure.liquid path="assets/img/projects/silentspeak_team_demo.jpg" title="Demoing the text-on-lens output." class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+
 Silent Speak is a **portable lip-language-to-text conversion solution** made of two parts:
 
 - **Lip Link Cam** — a vision hardware module with onboard computing. It captures lip movement and runs the lip-reading pipeline.
